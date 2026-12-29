@@ -273,7 +273,7 @@ else:
     @st.fragment(run_every=2)
     def render_live_mailbox():
         st.markdown('<div class="admin-content">', unsafe_allow_html=True)
-        st.subheader("📬 등록된 마음 보관함 (실시간 동기화 중 ⚡)")
+        st.subheader("📬 등록된 마음 보관함)")
 
         try:
             csv_url = SHEET_URL.replace("/edit", "/export?format=csv")
